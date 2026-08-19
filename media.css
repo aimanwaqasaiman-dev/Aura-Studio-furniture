@@ -1,0 +1,78 @@
+
+@media (max-width: 768px) {
+
+    /* Navigation becomes vertical or collapses */
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+   
+    .hero-content h1 {
+        font-size: 30px;
+        letter-spacing: 1px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    
+    .container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .box, 
+    .about-box, 
+    .contact-form, 
+    .map-box {
+        width: 100%;
+    }
+
+    
+    .map-box {
+        height: 280px;
+        margin-top: 10px;
+    }
+
+   
+    .section {
+        padding: 50px 15px;
+    }
+
+    .title {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+}
+@media (max-width: 768px) {
+    
+
+    .wrap {
+        flex-direction: column; 
+        gap: 35px;
+        text-align: center; 
+    }
+    
+    .socials {
+        display: flex;
+        justify-content: center; 
+        margin-top: 15px;
+    }
+
+    .socials a {
+        margin: 0 10px; 
+    }
+    
+    .line {
+        margin: 35px auto 20px auto;
+    }
+}

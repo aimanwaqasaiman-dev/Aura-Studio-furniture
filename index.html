@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aura Studio — premium interior design, architecture and visualization.">
+    <title>Aura Studio | Interior Design</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+    <div class="loader-logo">AURA</div>
+    <div class="loader-line"><span></span></div>
+</div>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<header class="header" id="header">
+    <a class="logo" href="#home">AURA <span>STUDIO</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <ul class="nav-links">
+            <li><a class="nav-link active" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#features">Philosophy</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="nav-cta" href="#contact">Book Consultation</a>
+    </nav>
+</header>
+
+<main>
+<section id="home" class="hero section-anchor">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+        <span class="eyebrow">INTERIOR • ARCHITECTURE • LIFESTYLE</span>
+        <h1>Minimalist Spaces.<br><em>Balanced Living.</em></h1>
+        <p>We design luxury residential and commercial spaces that blend functionality with timeless aesthetics.</p>
+        <div class="hero-actions">
+            <a class="btn" href="#services">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="text-btn" href="#gallery">View Gallery <i class="fa-solid fa-images"></i></a>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <i class="fa-solid fa-chevron-down"></i>
+    </div>
+</section>
+
+<section id="features" class="section section-anchor">
+    <div class="section-heading reveal">
+        <span class="eyebrow dark">OUR APPROACH</span>
+        <h2 class="title">Our Design Philosophy</h2>
+        <p>Every detail has a purpose. We create spaces that feel calm, useful and beautifully considered.</p>
+    </div>
+    <div class="container cards-grid">
+        <article class="box reveal">
+            <div class="icon-wrap"><i class="fa-solid fa-leaf icon"></i></div>
+            <span class="card-number">01</span>
+            <h3>Sustainability</h3>
+            <p>Eco-friendly materials and energy-conscious layouts designed for a more responsible future.</p>
+        </article>
+        <article class="box reveal">
+            <div class="icon-wrap"><i class="fa-solid fa-bezier-curve icon"></i></div>
+            <span class="card-number">02</span>
+            <h3>Minimalism</h3>
+            <p>Clean forms, natural light and peaceful proportions without unnecessary visual clutter.</p>
+        </article>
+        <article class="box reveal">
+            <div class="icon-wrap"><i class="fa-solid fa-couch icon"></i></div>
+            <span class="card-number">03</span>
+            <h3>Functionality</h3>
+            <p>Smart space planning tailored to your lifestyle, routines and practical everyday needs.</p>
+        </article>
+    </div>
+</section>
+
+<section id="services" class="section section-alt section-anchor">
+    <div class="section-heading reveal">
+        <span class="eyebrow dark">WHAT WE DO</span>
+        <h2 class="title">Our Expertise</h2>
+        <p>From the first concept to the final visual, our design process is built around your vision.</p>
+    </div>
+    <div class="container cards-grid">
+        <article class="box service-card reveal">
+            <div class="service-image image-one"></div>
+            <div class="service-content">
+                <span class="service-tag">01 / RESIDENTIAL</span>
+                <h3>Residential Design</h3>
+                <p>Complete transformation of villas, apartments and modern penthouses.</p>
+                <a href="#contact" class="service-link">Discuss your home <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+        <article class="box service-card reveal">
+            <div class="service-image image-two"></div>
+            <div class="service-content">
+                <span class="service-tag">02 / COMMERCIAL</span>
+                <h3>Commercial Spaces</h3>
+                <p>Premium offices, retail boutiques, cafés and restaurants that elevate your brand.</p>
+                <a href="#contact" class="service-link">Plan your space <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+        <article class="box service-card reveal">
+            <div class="service-image image-three"></div>
+            <div class="service-content">
+                <span class="service-tag">03 / VISUALIZATION</span>
+                <h3>3D Visualization</h3>
+                <p>Photorealistic renders and digital walkthroughs before construction begins.</p>
+                <a href="#contact" class="service-link">Visualize your idea <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section id="gallery" class="section gallery-section section-anchor">
+    <div class="section-heading reveal">
+        <span class="eyebrow dark">OUR WORK</span>
+        <h2 class="title">Selected Gallery</h2>
+        <p>Explore a selection of residential, commercial and visualization projects from Aura Studio.</p>
+    </div>
+
+    <div class="gallery-filters reveal" role="tablist" aria-label="Gallery filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Residential">Residential</button>
+        <button class="filter-btn" data-filter="Commercial">Commercial</button>
+        <button class="filter-btn" data-filter="3D Visualization">3D Visualization</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+        <article class="gallery-item reveal" data-category="Residential">
+            <button class="gallery-open" type="button" aria-label="Open Modern Living Room" data-full="images/img.jpg" data-title="Modern Living Room" data-category="Residential">
+                <img src="images/img.jpg" alt="Modern Living Room" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>Residential</small>
+                        <strong>Modern Living Room</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="Residential">
+            <button class="gallery-open" type="button" aria-label="Open Warm Minimal Bedroom" data-full="images/img2.jpg" data-title="Warm Minimal Bedroom" data-category="Residential">
+                <img src="images/img2.jpg" alt="Warm Minimal Bedroom" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>Residential</small>
+                        <strong>Warm Minimal Bedroom</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="Commercial">
+            <button class="gallery-open" type="button" aria-label="Open Boutique Office" data-full="images/img.jpg" data-title="Boutique Office" data-category="Commercial">
+                <img src="images/img.jpg" alt="Boutique Office" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>Commercial</small>
+                        <strong>Boutique Office</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="Commercial">
+            <button class="gallery-open" type="button" aria-label="Open Contemporary Lounge" data-full="images/img2.jpg" data-title="Contemporary Lounge" data-category="Commercial">
+                <img src="images/img2.jpg" alt="Contemporary Lounge" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>Commercial</small>
+                        <strong>Contemporary Lounge</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="3D Visualization">
+            <button class="gallery-open" type="button" aria-label="Open Concept Visualization" data-full="images/img.jpg" data-title="Concept Visualization" data-category="3D Visualization">
+                <img src="images/img.jpg" alt="Concept Visualization" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>3D Visualization</small>
+                        <strong>Concept Visualization</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="Residential">
+            <button class="gallery-open" type="button" aria-label="Open Elegant Dining Space" data-full="images/img2.jpg" data-title="Elegant Dining Space" data-category="Residential">
+                <img src="images/img2.jpg" alt="Elegant Dining Space" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>Residential</small>
+                        <strong>Elegant Dining Space</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="Commercial">
+            <button class="gallery-open" type="button" aria-label="Open Luxury Reception" data-full="images/img.jpg" data-title="Luxury Reception" data-category="Commercial">
+                <img src="images/img.jpg" alt="Luxury Reception" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>Commercial</small>
+                        <strong>Luxury Reception</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+        <article class="gallery-item reveal" data-category="3D Visualization">
+            <button class="gallery-open" type="button" aria-label="Open Architectural Concept" data-full="images/img2.jpg" data-title="Architectural Concept" data-category="3D Visualization">
+                <img src="images/img2.jpg" alt="Architectural Concept" loading="lazy">
+                <span class="gallery-overlay">
+                    <span>
+                        <small>3D Visualization</small>
+                        <strong>Architectural Concept</strong>
+                    </span>
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+        </article>
+    </div>
+</section>
+
+<section id="about" class="section about-section section-anchor">
+    <div class="about-layout">
+        <div class="about-image reveal">
+            <img src="images/img2.jpg" alt="Elegant interior designed by Aura Studio" loading="lazy">
+            <div class="experience-badge"><strong>10+</strong><span>Years of<br>design</span></div>
+        </div>
+        <div class="about-copy reveal">
+            <span class="eyebrow dark">THE STUDIO STORY</span>
+            <h2>Designing spaces with <em>meaning.</em></h2>
+            <p>At Aura Studio, we believe the best interiors do more than look beautiful. They support the way people live, work and connect.</p>
+            <p>Our multidisciplinary approach combines refined aesthetics, practical planning and sustainable thinking to create spaces that remain relevant for years.</p>
+            <div class="about-points">
+                <div><i class="fa-solid fa-check"></i><span>Personalized design direction</span></div>
+                <div><i class="fa-solid fa-check"></i><span>Detail-focused execution</span></div>
+                <div><i class="fa-solid fa-check"></i><span>Timeless material selection</span></div>
+            </div>
+            <a class="btn dark-btn" href="#contact">Work With Us <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact-section section-anchor">
+    <div class="section-heading reveal">
+        <span class="eyebrow dark">LET'S CREATE</span>
+        <h2 class="title">Build Your Dream Space</h2>
+        <p>Tell us a little about your project and our studio will get back to you.</p>
+    </div>
+
+    <div class="contact-layout">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+                <div class="field">
+                    <label for="name">Your Name *</label>
+                    <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
+                    <small class="error" id="nameError"></small>
+                </div>
+                <div class="field">
+                    <label for="email">Email Address *</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+                    <small class="error" id="emailError"></small>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="field">
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" name="phone" type="tel" placeholder="+92 300 0000000" autocomplete="tel">
+                    <small class="error" id="phoneError"></small>
+                </div>
+                <div class="field">
+                    <label for="service">Project Type *</label>
+                    <select id="service" name="service">
+                        <option value="">Select a service</option>
+                        <option>Residential Design</option>
+                        <option>Commercial Space</option>
+                        <option>3D Visualization</option>
+                        <option>Custom Furniture</option>
+                    </select>
+                    <small class="error" id="serviceError"></small>
+                </div>
+            </div>
+            <div class="field">
+                <label for="message">Tell us about your project *</label>
+                <textarea id="message" name="message" rows="5" placeholder="Describe your space, goals and requirements..."></textarea>
+                <small class="error" id="messageError"></small>
+            </div>
+            <button class="btn submit-btn" type="submit">Send Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+            <div class="form-success" id="formSuccess" role="status">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Thank you! Your inquiry has been received.</span>
+            </div>
+        </form>
+
+        <div class="contact-info reveal">
+            <div class="contact-card">
+                <span class="eyebrow">VISIT THE STUDIO</span>
+                <h3>Let's talk about your next space.</h3>
+                <p>We are available for residential and commercial projects in Karachi and beyond.</p>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i><span>+92 312 907654</span></li>
+                    <li><i class="fa-solid fa-envelope"></i><span>info@aurastudio.design</span></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span>Karachi, Pakistan</span></li>
+                </ul>
+            </div>
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps?q=Karachi%2C%20Pakistan&output=embed" title="Aura Studio location in Karachi" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="foot">
+    <div class="wrap">
+        <div class="column brand-column">
+            <a class="logo" href="#home">AURA <span>STUDIO</span></a>
+            <p class="desc">Crafting timeless and functional interior spaces that inspire modern living.</p>
+            <div class="socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="column">
+            <h4>Navigation</h4>
+            <ul class="links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Philosophy</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About Studio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="column">
+            <h4>Services</h4>
+            <ul class="links">
+                <li><a href="#services">Residential Design</a></li>
+                <li><a href="#services">Commercial Interiors</a></li>
+                <li><a href="#services">3D Visualization</a></li>
+                <li><a href="#services">Custom Furniture</a></li>
+            </ul>
+        </div>
+        <div class="column">
+            <h4>Contact</h4>
+            <ul class="info">
+                <li><i class="fa-solid fa-phone"></i> +92 312 907654</li>
+                <li><i class="fa-solid fa-envelope"></i> info@aurastudio.design</li>
+                <li><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</li>
+            </ul>
+        </div>
+    </div>
+    <hr class="line">
+    <div class="bottom"><p>© 2026 Aura Design Studio. Crafted for Timeless Living. All rights reserved.</p></div>
+</footer>
+
+<!-- Gallery Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="">
+        <div class="lightbox-caption">
+            <small id="lightboxCategory"></small>
+            <strong id="lightboxTitle"></strong>
+        </div>
+    </div>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
